@@ -1,0 +1,28 @@
+{
+  "name": "gsc-optimizer",
+  "displayName": "GSC (Search Console) Optimizer - Automations.app",
+  "version": "1.0.0",
+  "description": "12 technical Google Search Console optimizer skills for property mapping, authorized read queries, pagination, data freshness, filters, GA4 alignment, bulk export and report QA.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/gsc-optimizer",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Google Search Console",
+    "GSC API",
+    "Search Analytics API",
+    "Search Console property mapping",
+    "URL Inspection API",
+    "GA4",
+    "BigQuery bulk export",
+    "data freshness",
+    "API pagination",
+    "OAuth",
+    "agent skills"
+  ]
+}
