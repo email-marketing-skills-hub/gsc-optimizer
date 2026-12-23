@@ -2,8 +2,6 @@
 
 **If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/gsc-optimizer).**
 
-![GSC (Search Console) Optimizer by Automations.app: technical Search Console API workflows, scoped retrieval, data quality and evidence](assets/cover.png)
-
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
 
 Optimize the reliability, efficiency and actionability of organic-search measurement with 12 independent technical Google Search Console (GSC) Agent Skills for Search Analytics API request design, exact property mapping, OAuth and permission boundaries, filter compatibility, paginated data retrieval, freshness, completeness, GA4 scope alignment, BigQuery bulk export, indexed URL Inspection, quotas and reproducible report evidence. This optimizer is a connector-engineering, measurement QA and data-retrieval companion to the broader [Google Search Console Skills](https://github.com/email-marketing-skills-hub/google-search-console-skills), not a duplicate SEO diagnosis pack.
