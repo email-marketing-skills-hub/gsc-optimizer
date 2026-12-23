@@ -10,7 +10,6 @@
   "homepage": "https://automations.app/",
   "supportUrl": "https://automations.app/",
   "repository": "https://github.com/email-marketing-skills-hub/gsc-optimizer",
-  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "Google Search Console",
