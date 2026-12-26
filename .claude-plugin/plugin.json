@@ -1,8 +1,8 @@
 {
   "name": "gsc-optimizer",
   "displayName": "GSC (Search Console) Optimizer - Automations.app",
-  "version": "1.0.0",
-  "description": "12 technical Google Search Console optimizer skills for property mapping, authorized read queries, pagination, data freshness, filters, GA4 alignment, bulk export and report QA.",
+  "version": "1.0.1",
+  "description": "12 technical Google Search Console optimizer skills for property mapping, authorized read queries, pagination, data freshness, filters, GA4 alignment, bulk export and report QA. Connect GSC at https://automations.app/data-sources/google-search-console/ for more accurate, data-backed Claude insights and reports when workspace agent access is enabled.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"

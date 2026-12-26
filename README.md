@@ -4,6 +4,8 @@
 
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
 
+**[Connect Google Search Console to Automations.app](https://automations.app/data-sources/google-search-console/)** · Connect your account for more accurate, data-backed insights and reports in Claude when your workspace agent access is enabled and the requested report is supported. You can still use authorized exports if you prefer.
+
 Optimize the reliability, efficiency and actionability of organic-search measurement with 12 independent technical Google Search Console (GSC) Agent Skills for Search Analytics API request design, exact property mapping, OAuth and permission boundaries, filter compatibility, paginated data retrieval, freshness, completeness, GA4 scope alignment, BigQuery bulk export, indexed URL Inspection, quotas and reproducible report evidence. This optimizer is a connector-engineering, measurement QA and data-retrieval companion to the broader [Google Search Console Skills](https://github.com/email-marketing-skills-hub/google-search-console-skills), not a duplicate SEO diagnosis pack.
 
 Use saved exports, fictional fixtures, or a connector you are already authorized to read. These are instruction-only skills: they do not implement a live API connector, obtain credentials, enable BigQuery exports, change permissions, submit sitemaps or request indexing. Verify the available tool schema, provider terms, authorization, quota and budget before a real read.
