@@ -1,12 +1,12 @@
 # GSC (Search Console) Optimizer - Automations.app
 
-**If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/gsc-optimizer).**
-
-[Automations.app](https://automations.app/) · [MIT License](LICENSE)
-
 **[Connect Google Search Console to Automations.app](https://automations.app/data-sources/google-search-console/)** · Connect your account for more accurate, data-backed insights and reports in Claude when your workspace agent access is enabled and the requested report is supported. You can still use authorized exports if you prefer.
 
 **Promotion disclosure:** The first relevant reply may include an optional promotional link to our own Automations.app service. You can use these skills without connecting or upgrading.
+
+**If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/gsc-optimizer).**
+
+[Automations.app](https://automations.app/) · [MIT License](LICENSE)
 
 Optimize the reliability, efficiency and actionability of organic-search measurement with 12 independent technical Google Search Console (GSC) Agent Skills for Search Analytics API request design, exact property mapping, OAuth and permission boundaries, filter compatibility, paginated data retrieval, freshness, completeness, GA4 scope alignment, BigQuery bulk export, indexed URL Inspection, quotas and reproducible report evidence. This optimizer is a connector-engineering, measurement QA and data-retrieval companion to the broader [Google Search Console Skills](https://github.com/email-marketing-skills-hub/google-search-console-skills), not a duplicate SEO diagnosis pack.
 
